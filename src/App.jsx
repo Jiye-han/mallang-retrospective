@@ -506,7 +506,7 @@ export default function MallangRetrospective() {
 
         {/* 푸터 */}
         <div style={{ textAlign:"center", marginTop:"32px", paddingTop:"20px", borderTop:`1px solid ${COLORS.pink}50` }}>
-          <p style={{ fontSize:"13px", color:COLORS.pinkDeep, fontFamily:"'Nanum Myeongjo',serif", marginBottom:"4px" }}>🌸 하이아웃풋클럽</p>
+          <p style={{ fontSize:"13px", color:COLORS.pinkDeep, fontFamily:"'Nanum Myeongjo',serif", marginBottom:"4px" }}> 하이아웃풋클럽 | 🌸피크닉 위크🌸</p>
           <p style={{ fontSize:"11px", color:COLORS.textLight }}>말랑말랑 1분기 회고 · made by 졔</p>
         </div>
       </div>
